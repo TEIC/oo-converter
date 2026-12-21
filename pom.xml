@@ -157,7 +157,7 @@
     <dependency>
         <groupId>org.libreoffice</groupId>
         <artifactId>libreoffice</artifactId>
-        <version>7.5.3</version>
+        <version>26.2.2</version>
     </dependency>
     <!-- https://mvnrepository.com/artifact/commons-cli/commons-cli -->
     <dependency>
